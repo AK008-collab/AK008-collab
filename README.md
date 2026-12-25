@@ -10,11 +10,10 @@ I’m currently strengthening my robotics software skills for robotics internshi
 
 ## 🤖 Robotics Internship Focus
 
-I’m building my skills around the core workflow used in mobile robotics:
+I’m building my skills around the workflow used in mobile robotics:
 
 - **ROS / ROS 2 fundamentals:** nodes, topics, messages, launch files and TF concepts
-- **Gazebo:** robot simulation and testing behaviors in a virtual environment
-- **SLAM (currently learning):** understanding mapping and localization workflows
+- **MuJoCo and CoppeliaSim:** robot simulation and testing behaviors in a virtual environment
 - **Robot navigation (learning path):** sensor data, odometry, maps and autonomous navigation concepts
 - **Linux:** Ubuntu-based development and command-line workflows
 - **Python and C++:** programming foundations for robotics applications
@@ -27,7 +26,7 @@ I’m building my skills around the core workflow used in mobile robotics:
 
 | Area | Focus |
 |---|---|
-| 🤖 Robotics | ROS fundamentals, Gazebo simulation, sensing, control and autonomous systems |
+| 🤖 Robotics | ROS fundamentals, MuJoCo simulation, sensing, control and autonomous systems |
 | 🔧 Embedded Systems | ESP32, ESP8266, Embedded C, sensor and actuator integration |
 | 📡 IoT & Wireless | ESP-NOW, RSSI, wireless communication and real-time monitoring |
 | 🚁 UAV Systems | Drone technology and drone-based surveying experience |
